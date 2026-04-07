@@ -39,7 +39,7 @@ public class PriceAlertService extends Service {
     List<DSEModel> stockList = new ArrayList<>();
     private SharedPreferences alertPrefs;
 
-    private static final String URL = "https://shihab.technetia.xyz/GUB/8thSem/CSE426/DSEBOT/show_dse_data.php";
+    private static final String URL = "https://technetia.xyz/DSEBOT/show_dse_data.php";
 
     @Override
     public void onCreate() {

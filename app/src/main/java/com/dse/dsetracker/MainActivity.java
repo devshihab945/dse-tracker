@@ -46,7 +46,7 @@ public class MainActivity extends AppCompatActivity {
     private List<DSEModel> dseList;
     private DSEAdapter adapter;
 
-    private static final String URL = "https://shihab.technetia.xyz/GUB/8thSem/CSE426/DSEBOT/show_dse_data.php";
+    private static final String URL = "https://technetia.xyz/DSEBOT/show_dse_data.php";
 
     ImageView btnRefresh, btnSearch;
     TextView tvMarketStatus;
@@ -127,7 +127,7 @@ public class MainActivity extends AppCompatActivity {
             tvMarketStatus.setTextColor(ContextCompat.getColor(this, R.color.red));
         } else if (isMarketOpen) {
             tvMarketStatus.setText("Open");
-            tvMarketStatus.setTextColor(ContextCompat.getColor(this, R.color.green));
+            tvMarketStatus.setTextColor(ContextCompat.getColor(this, R.color.white));
         } else {
             tvMarketStatus.setText("Closed");
             tvMarketStatus.setTextColor(ContextCompat.getColor(this, R.color.red));

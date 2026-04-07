@@ -38,7 +38,7 @@ public class SearchActivity extends AppCompatActivity {
     private List<DSEModel> dseList;
     private DSEAdapter adapter;
 
-    private static final String URL = "https://shihab.technetia.xyz/GUB/8thSem/CSE426/DSEBOT/dse_query.php";
+    private static final String URL = "https://technetia.xyz/DSEBOT/dse_query.php";
 
     ImageView ivBack, btnRefresh, btnSearch;
     EditText edSearch;

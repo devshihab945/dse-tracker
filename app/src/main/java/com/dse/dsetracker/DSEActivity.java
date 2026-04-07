@@ -71,18 +71,18 @@ public class DSEActivity extends AppCompatActivity {
         url = getIntent().getStringExtra("url");
 
         if (url == null) {
-            url = "https://shihab.technetia.xyz/GUB/8thSem/CSE426/DSEBOT/show_dse_data.php";
+            url = "https://technetia.xyz/DSEBOT/show_dse_data.php";
         }
 
         // Set title & URL based on type
         switch (type != null ? type : "") {
             case "top_gaining":
                 tvTitle.setText("Top Gaining Companies");
-                url = "https://shihab.technetia.xyz/GUB/8thSem/CSE426/DSEBOT/top_gaining.php";
+                url = "https://technetia.xyz/DSEBOT/top_gaining.php";
                 break;
             case "top_losing":
                 tvTitle.setText("Top Losing Companies");
-                url = "https://shihab.technetia.xyz/GUB/8thSem/CSE426/DSEBOT/top_losing.php";
+                url = "https://technetia.xyz/DSEBOT/top_losing.php";
                 break;
             case "favorite":
                 tvTitle.setText("Favorite Companies");
@@ -124,7 +124,7 @@ public class DSEActivity extends AppCompatActivity {
             return;
         }
         // Fetch all data then filter
-        fetchDSEData("https://shihab.technetia.xyz/GUB/8thSem/CSE426/DSEBOT/show_dse_data.php", favorites);
+        fetchDSEData("https://technetia.xyz/DSEBOT/show_dse_data.php", favorites);
     }
 
     private void fetchDSEData(String requestUrl, Set<String> filterFavorites) {
